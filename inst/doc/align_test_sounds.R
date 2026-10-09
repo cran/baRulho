@@ -285,7 +285,6 @@ aligned_tests <-
     X = master_annotations,
     Y = markers_position,
     by.song = TRUE,
-    remove.markers = FALSE,
     path = tempdir()
   )
 
